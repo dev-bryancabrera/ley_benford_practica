@@ -1,0 +1,10 @@
+﻿digito,frecuencia_abs,pct_observado,pct_benford,desviacion_pp,conformidad
+1,165,16.5,30.1,-13.6,REVISAR
+2,126,12.6,17.61,-5.01,REVISAR
+3,75,7.5,12.49,-4.99,REVISAR
+4,66,6.6,9.69,-3.09,REVISAR
+5,161,16.1,7.92,8.18,REVISAR
+6,136,13.6,6.69,6.91,REVISAR
+7,124,12.4,5.8,6.6,REVISAR
+8,39,3.9,5.12,-1.22,Buena
+9,108,10.8,4.58,6.22,REVISAR
